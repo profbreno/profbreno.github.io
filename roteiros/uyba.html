@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Roteiro Uruguai & BA 2026 | Família & Bebé</title>
+    <title>Roteiro Uruguai 2027 | Família & Bebê</title>
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -59,21 +59,20 @@
         
         <div class="max-w-4xl mx-auto text-center">
             <div class="inline-block bg-yellow-400 text-blue-900 font-bold px-4 py-1 rounded-full text-sm mb-4 shadow-sm text-blue-900 uppercase tracking-wider">
-                <i class="fas fa-plane"></i> 04 a 15 de Novembro de 2026
+                <i class="fas fa-plane"></i> 16 a 23 de maio de 2027
             </div>
-            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 text-white">Uruguai & Buenos Aires</h1>
-            <p class="text-xl opacity-90 font-light italic text-white">"O conforto do bebé em primeiro lugar"</p>
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4 text-white">Uruguai com bebê</h1>
+            <p class="text-xl opacity-90 font-light italic text-white">"O conforto do bebê em primeiro lugar"</p>
         </div>
     </header>
 
     <!-- Navegação de Abas -->
     <nav class="max-w-5xl mx-auto px-6 -mt-8 mb-8 sticky top-4 z-50">
         <div class="bg-white rounded-2xl shadow-xl flex justify-start md:justify-center overflow-x-auto p-2 gap-2">
-            <button onclick="switchTab('punta1')" id="btn-punta1" class="px-4 py-2 text-sm md:text-base transition-all active-tab whitespace-nowrap rounded-lg">Punta del Este</button>
+            <button onclick="switchTab('resumo')" id="btn-resumo" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg active-tab">Resumo</button>
             <button onclick="switchTab('mvd')" id="btn-mvd" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg text-gray-500">Montevidéu</button>
             <button onclick="switchTab('colonia')" id="btn-colonia" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg text-gray-500">Colonia</button>
-            <button onclick="switchTab('buenosaires')" id="btn-buenosaires" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg text-gray-500">Buenos Aires</button>
-            <button onclick="switchTab('retorno')" id="btn-retorno" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg text-gray-500">Retorno</button>
+            <button onclick="switchTab('punta')" id="btn-punta" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg text-gray-500">Punta del Este</button>
             <button onclick="switchTab('conversor')" id="btn-conversor" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg text-gray-500">Conversor</button>
             <button onclick="switchTab('logistica')" id="btn-logistica" class="px-4 py-2 text-sm md:text-base transition-all whitespace-nowrap rounded-lg text-gray-500">Info & Voos</button>
         </div>
@@ -81,307 +80,218 @@
 
     <main class="max-w-4xl mx-auto px-6 mb-20">
 
-        <!-- FASE 1: PUNTA DEL ESTE (Dias 1-3) -->
-        <div id="punta1" class="fade-in space-y-6">
-            <div class="hotel-card p-5 rounded-xl shadow-sm">
-                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Hospedagem em Punta del Este</h3>
-                <p class="text-sm text-green-700 mt-1"><strong>Sugerido: The Grand Hotel ou Enjoy Punta del Este.</strong> Proximidade às praias Mansa e Brava.</p>
+        <div id="resumo" class="fade-in space-y-6">
+            <img src="https://images.unsplash.com/photo-1591323803333-ea760190d6d0?w=800&h=250&fit=crop" alt="La Mano, em Punta del Este" class="attraction-image">
+            <div class="baby-tip p-5 rounded-xl text-sm text-blue-900 space-y-2">
+                <p><strong>Sete noites, três bases:</strong> 2 em Montevidéu, 2 em Colonia del Sacramento e 3 em Punta del Este. Punta fica por último porque está do mesmo lado do aeroporto, o que encurta a estrada no dia da volta.</p>
+                <p><strong>Ritmo:</strong> um passeio principal por dia, com pausa depois do almoço para a soneca. O sol se põe por volta das <a href="https://www.onde-e-quando.net/when/america-do-sul/uruguai/punta-del-este/maio/" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">17h45–17h50</a> em maio, então os passeios ao ar livre ficam entre 10h e 17h30.</p>
             </div>
-
-            <!-- Dia 1: Chegada Punta del Este -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-blue-600"></div>
-                <img src="https://images.unsplash.com/photo-1591323803333-ea760190d6d0?w=800&h=250&fit=crop" alt="Punta del Este - Praia" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-blue-600 font-bold text-xs uppercase">Dia 1 • 04/11 (Quarta)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">☀️ Chegada e Estrada até Punta del Este</h2>
-                <p class="text-gray-600 text-sm mb-3">Voo AD8760 (14:00). Retirada em MVD pela Ruta Interbalnearia (~115 km).</p>
-                                <!-- ...existing code... -->
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-plane-arrival mt-1 text-gray-400"></i> Chegada em MVD e retirada do carro elétrico.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-car mt-1 text-gray-400"></i> Checagem do VE: cabos, triangle, kit primeiros socorros.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-map mt-1 text-gray-400"></i> Ruta Interbalnearia até Punta (península com praias Mansa & Brava).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-hand-paper mt-1 text-gray-400"></i> Visita a La Mano (Monumento Los Dedos) na Playa Brava.</li>
-                </ul>
-                <!-- ...existing code... -->
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Jantar:</strong> <strong>Lo de Tere</strong> (Punta del Este) — gastronomia sustentável com frutos do mar locais (raviólis de siri e culinária costeira uruguaia).
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2"><i class="fas fa-calendar-alt text-blue-600"></i> A semana</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left text-gray-600">
+                        <thead><tr class="border-b border-gray-300 text-slate-800"><th class="py-2 pr-4">Data</th><th class="py-2 pr-4">Plano principal</th><th class="py-2 pr-4">Estrada</th><th class="py-2 pr-4">Noite em</th></tr></thead>
+                        <tbody>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Dom., 16</td><td class="py-2 pr-4">Chegada às 14h25 e rambla</td><td class="py-2 pr-4">Só aeroporto–hotel</td><td class="py-2 pr-4">Montevidéu</td></tr>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Seg., 17 (feriado)</td><td class="py-2 pr-4">Ciudad Vieja e rambla</td><td class="py-2 pr-4">Nenhuma</td><td class="py-2 pr-4">Montevidéu</td></tr>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Ter., 18</td><td class="py-2 pr-4">Parque Rodó e ida a Colonia</td><td class="py-2 pr-4">180 km, cerca de 2h30</td><td class="py-2 pr-4">Colonia</td></tr>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Qua., 19</td><td class="py-2 pr-4">Bairro histórico de Colonia</td><td class="py-2 pr-4">Nenhuma</td><td class="py-2 pr-4">Colonia</td></tr>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Qui., 20</td><td class="py-2 pr-4">Almoço em vinícola e ida a Punta</td><td class="py-2 pr-4">Mais de 4h, em duas partes</td><td class="py-2 pr-4">Punta del Este</td></tr>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Sex., 21</td><td class="py-2 pr-4">Arboretum Lussich e pôr do sol na Casapueblo</td><td class="py-2 pr-4">Cerca de 30 km</td><td class="py-2 pr-4">Punta del Este</td></tr>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Sáb., 22</td><td class="py-2 pr-4">La Barra e parque de esculturas do MACA</td><td class="py-2 pr-4">Cerca de 40 km</td><td class="py-2 pr-4">Punta del Este</td></tr>
+                            <tr class="border-b border-gray-100"><td class="py-2 pr-4">Dom., 23</td><td class="py-2 pr-4">Volta: voo às 14h40</td><td class="py-2 pr-4">Cerca de 1h30 até o aeroporto</td><td class="py-2 pr-4">Recife</td></tr>
+                        </tbody>
+                    </table>
                 </div>
             </div>
 
-            <!-- Dia 2: Bodega Garzón + José Ignacio -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-blue-500"></div>
-                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=250&fit=crop" alt="Bodega Garzón - Vinícola" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-blue-600 font-bold text-xs uppercase">Dia 2 • 05/11 (Quinta)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🍷 Terroir de Garzón + José Ignacio</h2>
-                <p class="text-gray-600 text-sm mb-3">Manhã na Bodega Garzón — vinícola icônica com degustação guiada (corte Balasto, vinhos únicos).</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-wine-glass mt-1 text-gray-400"></i> <a href="https://www.bodegagarzon.com/" target="_blank" class="text-blue-600 hover:underline font-semibold">Bodega Garzón</a>: degustação e visita guiada (~UYU 2.500–6.000 / ~US$ 60–150).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço tardio: Parador La Huella (José Ignacio) — renome internacional.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-lighthouse mt-1 text-gray-400"></i> Tarde: Farol de José Ignacio e retorno via La Barra.</li>
-                </ul>
-                <div class="winery-tip p-3 rounded-lg text-xs text-purple-800">
-                    <strong>Dica:</strong> Paisagem rural de Garzón com vistas panorâmicas da Ruta 39.
-                </div>
-            </div>
-
-            <!-- Dia 3: Alto de la Ballena & Casapueblo -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-purple-600"></div>
-                <img src="https://images.unsplash.com/photo-1583270423776-391f5d70576b?w=800&h=250&fit=crop" alt="Casapueblo - Pôr do Sol" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-purple-600 font-bold text-xs uppercase">Dia 3 • 06/11 (Sexta)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🍇 Vinhos Boutique, Pôr do Sol e Alta Gastronomia</h2>
-                <p class="text-gray-600 text-sm mb-3">Manhã na Alto de la Ballena (bodega boutique, Tannat-Viognier, deck panorâmico).</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-wine-bottle mt-1 text-gray-400"></i> Alto de la Ballena: vinhos boutique com vista panorâmica.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço: I'marangatú (Praia Mansa) — ceviches, poke, parador moderno à beira-mar.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-landmark mt-1 text-gray-400"></i> Tarde: Casapueblo (obra de Carlos Páez Vilaró, espetáculo "Cerimônia do Sol").</li>
-                </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Jantar:</strong> <strong>La Bourgogne</strong> (Punta del Este) — alta gastronomia francesa em ambiente elegante.
-                </div>
-            </div>
         </div>
 
-        <!-- FASE 2: MONTEVIDÉU (Dias 4-6) -->
         <div id="mvd" class="fade-in space-y-6 hidden-tab">
             <div class="hotel-card p-5 rounded-xl shadow-sm">
-                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Estadia em MVD</h3>
-                <p class="text-sm text-green-700 mt-1"><strong>Sugerido: Hyatt Centric Pocitos.</strong> Estrutura familiar premium frente à Rambla.</p>
+                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Hospedagem em Montevidéu (16 a 18)</h3>
+                <p class="text-sm text-green-700 mt-1"><strong>Onde procurar: Punta Carretas ou Pocitos.</strong> Pedir: berço, garagem e aquecimento.</p>
             </div>
 
-            <!-- Dia 4: Chegada a Montevidéu -->
+            <!-- Dia 1 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-2 h-full bg-blue-600"></div>
+                <img src="https://images.unsplash.com/photo-1598289993193-5efe1657f971?w=800&h=250&fit=crop" alt="Letreiro de Montevidéu na rambla de Pocitos" class="attraction-image">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-blue-600 font-bold text-xs uppercase">Dia 1 • 16/05 (Domingo)</span>
+                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
+                </div>
+                <h2 class="text-xl font-bold mb-3">✈️ Chegada a Montevidéu</h2>
+                <p class="text-gray-600 text-sm mb-3">Pouso em Carrasco e fim de tarde leve na orla.</p>
+                <ul class="space-y-3 mb-4 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-plane-arrival mt-1 text-gray-400"></i> <span><strong>14h25:</strong> pouso em Carrasco. Contem cerca de uma hora e meia para imigração, malas, retirada do carro e instalação da cadeirinha.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-car mt-1 text-gray-400"></i> <span><strong>16h:</strong> saída de carro até o hotel, em Pocitos ou Punta Carretas.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-walking mt-1 text-gray-400"></i> <span><strong>17h:</strong> passeio curto pela rambla, a tempo do pôr do sol. Se o voo atrasar, fica para segunda.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-shopping-basket mt-1 text-gray-400"></i> <span><strong>Noite:</strong> mercado para fraldas e água, jantar cedo perto do hotel.</span></li>
+                </ul>
+            </div>
+
+            <!-- Dia 2 -->
             <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
                 <div class="absolute top-0 left-0 w-2 h-full bg-orange-600"></div>
-                <img src="https://images.unsplash.com/photo-1583270425012-1de82718620e?w=800&h=250&fit=crop" alt="Montevidéu - Ciudad Vieja" class="attraction-image">
+                <img src="https://images.unsplash.com/photo-1583270425012-1de82718620e?w=800&h=250&fit=crop" alt="Palacio Salvo, na Plaza Independencia" class="attraction-image">
                 <div class="flex justify-between items-start mb-2">
-                    <span class="text-orange-600 font-bold text-xs uppercase">Dia 4 • 07/11 (Sábado)</span>
+                    <span class="text-orange-600 font-bold text-xs uppercase">Dia 2 • 17/05 (Segunda, feriado)</span>
                     <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
                 </div>
-                <h2 class="text-xl font-bold mb-3">📍 Chegada a Montevidéu e Cidade Velha</h2>
-                <p class="text-gray-600 text-sm mb-3">Translado: Punta del Este → Montevidéu (~130 km). Recarga na Electrolinera Leguizamón.</p>
+                <h2 class="text-xl font-bold mb-3">🏛️ Ciudad Vieja no feriado</h2>
+                <p class="text-gray-600 text-sm mb-3">O feriado da Batalha de Las Piedras, de 18 de maio, <a href="https://www.jibble.io/es/recursos/calendario-feriados-uruguay" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">passa para esta segunda</a>. Parte do comércio pode fechar, e a lista oficial <a href="https://www.gub.uy/ministerio-educacion-cultura/comunicacion/noticias/museos-abiertos-turismo" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">não traz abertura às segundas</a> para o Museu de Artes Visuais, o Taranco e o Figari. Por isso o dia é de rua.</p>
                 <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-plug mt-1 text-gray-400"></i> Recarga: Electrolinera Leguizamón (rápida e central).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço: Mercado del Puerto – parrilla uruguaia tradicional com vinho local (Medio y Medio).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-walking mt-1 text-gray-400"></i> Tarde: Ciudad Vieja, Puerta de la Ciudadela, Plaza Independencia e Museu Andes 1972.</li>
+                    <li class="flex items-start gap-2"><i class="fas fa-landmark mt-1 text-gray-400"></i> <span><strong>10h:</strong> Plaza Independencia, Puerta de la Ciudadela, fachada do Teatro Solís e calçadão Sarandí.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> <span><strong>12h:</strong> almoço de parrilla no Mercado del Puerto. Cheguem cedo, antes do barulho e da fumaça. Confirmem a abertura no feriado.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-bed mt-1 text-gray-400"></i> <span><strong>14h:</strong> soneca no hotel.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-walking mt-1 text-gray-400"></i> <span><strong>16h:</strong> rambla de Pocitos e letreiro de Montevidéu, até o pôr do sol.</span></li>
                 </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Jantar:</strong> <strong>Primuseum</strong> — jantar com show de tango intimista.
-                </div>
-            </div>
-
-            <!-- Dia 5: Vinhedos Urbanos -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-green-600"></div>
-                <img src="https://plus.unsplash.com/premium_photo-1742457663702-70cebffec269?w=800&h=250&fit=crop" alt="Bodega Bouza - Vinhos" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-green-600 font-bold text-xs uppercase">Dia 5 • 08/11 (Domingo)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🍷 Vinhedos Urbanos e Bairro do Prado</h2>
-                <p class="text-gray-600 text-sm mb-3">Manhã: Bodega Bouza – degustação com almoço harmonizado (vinhos Tannat, Albariño, B6 e coleção de carros clássicos).</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-wine-glass mt-1 text-gray-400"></i> Bodega Bouza: visita guiada e degustação.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-tree mt-1 text-gray-400"></i> Tarde: Bairro do Prado — Jardim Botânico e Rosedal.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Jantar: La Pulpería (Punta Carretas) – parrilla clássica uruguaia.</li>
-                </ul>
-                <div class="winery-tip p-3 rounded-lg text-xs text-purple-800">
-                    <strong>Reserva:</strong> Faça a reserva de almoço harmonizado com antecedência.
-                </div>
-            </div>
-
-            <!-- Dia 6: Rambla e Preparação -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-green-500"></div>
-                <img src="https://images.unsplash.com/photo-1598289993193-5efe1657f971?w=800&h=250&fit=crop" alt="Rambla de Montevidéu" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-green-600 font-bold text-xs uppercase">Dia 6 • 09/11 (Segunda)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🌳 Rambla, Cocô e Preparação</h2>
-                <p class="text-gray-600 text-sm mb-3">Manhã: Caminhada pela Rambla de Pocitos / Punta Carretas (pontos fotográficos clássicos).</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-walking mt-1 text-gray-400"></i> Rambla de Pocitos e Punta Carretas.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço: Café Misterio (Carrasco) – gastronomia contemporânea e sushi top.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-car mt-1 text-gray-400"></i> Tarde: Carga total do VE, revisão de documentos e itens de fronteira.</li>
-                </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Noite:</strong> Pernoite em MVD para preparação da travessia.
+                <div class="bg-slate-50 p-3 rounded-lg text-xs mt-3">
+                    <strong>Se chover:</strong> Punta Carretas Shopping, com almoço e passeio cobertos.
                 </div>
             </div>
         </div>
 
-        <!-- FASE 3: COLONIA E TRAVESSIA (Dias 7-8) -->
         <div id="colonia" class="fade-in space-y-6 hidden-tab">
             <div class="hotel-card p-5 rounded-xl shadow-sm">
-                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Hospedagem em Colonia</h3>
-                <p class="text-sm text-green-700 mt-1"><strong>Sugerido: Charco Hotel ou Sheraton Colonia.</strong> No coração do Bairro Histórico UNESCO.</p>
+                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Hospedagem em Colonia (18 a 20)</h3>
+                <p class="text-sm text-green-700 mt-1"><strong>Onde procurar: dentro ou ao lado do bairro histórico.</strong> Pedir: berço, quarto térreo e vaga.</p>
             </div>
-            <!-- Dia 7 -->
+
+            <!-- Dia 3 -->
             <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
                 <div class="absolute top-0 left-0 w-2 h-full bg-yellow-600"></div>
-                <img src="https://images.unsplash.com/photo-1712926631295-abed884a8000?w=800&h=250&fit=crop" alt="Colonia del Sacramento" class="attraction-image">
                 <div class="flex justify-between items-start mb-2">
-                    <span class="text-yellow-600 font-bold text-xs uppercase">Dia 7 • 10/11 (Terça)</span>
+                    <span class="text-yellow-600 font-bold text-xs uppercase">Dia 3 • 18/05 (Terça)</span>
                     <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
                 </div>
-                <h2 class="text-xl font-bold mb-3">🛣️ Rumo ao Oeste: Montevidéu → Colonia del Sacramento</h2>
-                <p class="text-gray-600 text-sm mb-3">Estrada: ~180 km pela Ruta 1 — boa pavimentação e paisagem rural.</p>
+                <h2 class="text-xl font-bold mb-3">🌳 Parque Rodó e estrada para Colonia</h2>
+                <p class="text-gray-600 text-sm mb-3">Manhã em Montevidéu e estrada na hora da soneca: <a href="https://wanderlog.com/drive/between/131084/131165/montevideo-to-colonia-del-sacramento-drive" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">180 km, cerca de 2h30</a>.</p>
                 <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-plug mt-1 text-gray-400"></i> Pontos de Recarga: ANCAP Rosario e ANCAP Colônia (para carga plena).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço: Charco Bistró – refinado à beira-rio no Bairro Histórico.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-landmark mt-1 text-gray-400"></i> Passeios: Calle de los Suspiros, farol, convento e Patrimônio Mundial UNESCO.</li>
+                    <li class="flex items-start gap-2"><i class="fas fa-suitcase mt-1 text-gray-400"></i> <span><strong>9h30:</strong> check-out, com as malas já no carro.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-tree mt-1 text-gray-400"></i> <span><strong>10h30:</strong> Parque Rodó, com lago, gramado e brinquedos, para o bebê gastar energia antes da estrada. Não deixem malas à vista no carro.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> <span><strong>12h:</strong> almoço cedo.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-car mt-1 text-gray-400"></i> <span><strong>13h30:</strong> saída para Colonia, na hora da soneca.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-sun mt-1 text-gray-400"></i> <span><strong>17h:</strong> pôr do sol na orla do bairro histórico.</span></li>
                 </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Hospedagem:</strong> Charco Hotel ou Sheraton Colonia.
+            </div>
+
+            <!-- Dia 4 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-2 h-full bg-yellow-600"></div>
+                <img src="https://images.unsplash.com/photo-1712926631295-abed884a8000?w=800&h=250&fit=crop" alt="Fachada coberta de hera em Colonia del Sacramento" class="attraction-image">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-yellow-600 font-bold text-xs uppercase">Dia 4 • 19/05 (Quarta)</span>
+                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
+                </div>
+                <h2 class="text-xl font-bold mb-3">🏘️ Colonia sem pressa</h2>
+                <p class="text-gray-600 text-sm mb-3">Bairro histórico de manhã e orla à tarde.</p>
+                <ul class="space-y-3 mb-4 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-landmark mt-1 text-gray-400"></i> <span><strong>10h:</strong> Portón de Campo, Calle de los Suspiros, Plaza Mayor e farol. Subam ao farol um adulto por vez.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> <span><strong>12h30:</strong> almoço no centro histórico.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-bed mt-1 text-gray-400"></i> <span><strong>14h:</strong> soneca na pousada.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-walking mt-1 text-gray-400"></i> <span><strong>15h30:</strong> orla do Real de San Carlos e a antiga Plaza de Toros.</span></li>
+                </ul>
+                <div class="baby-tip p-3 rounded-lg text-xs mt-3">
+                    <strong>Dica bebê:</strong> o calçamento é de pedra irregular: o canguru funciona melhor que o carrinho.
+                </div>
+                <div class="bg-slate-50 p-3 rounded-lg text-xs mt-3">
+                    <strong>Se chover:</strong> um dos museus pequenos do centro. Os dias de abertura variam entre eles; o do Azulejo, por exemplo, <a href="https://whichmuseum.com/museum/tile-museum-colonia-del-sacramento-22714/opening-hours" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">abre de quarta a domingo, das 11h30 às 16h30</a>.
+                </div>
+            </div>
+        </div>
+
+        <div id="punta" class="fade-in space-y-6 hidden-tab">
+            <div class="hotel-card p-5 rounded-xl shadow-sm">
+                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Hospedagem em Punta del Este (20 a 23)</h3>
+                <p class="text-sm text-green-700 mt-1"><strong>Onde procurar: Península ou começo da Playa Mansa.</strong> Pedir: berço, cozinha e garagem.</p>
+            </div>
+
+            <!-- Dia 5 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-2 h-full bg-purple-600"></div>
+                <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&h=250&fit=crop" alt="Taças de vinho tinto" class="attraction-image">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-purple-600 font-bold text-xs uppercase">Dia 5 • 20/05 (Quinta)</span>
+                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
+                </div>
+                <h2 class="text-xl font-bold mb-3">🍷 Vinícola e chegada a Punta del Este</h2>
+                <p class="text-gray-600 text-sm mb-3">É o dia mais longo de carro, com <a href="https://www.viajenaviagem.com/roteiros-uruguai/" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">pelo menos 4 horas</a> de estrada. O almoço divide o trajeto ao meio.</p>
+                <ul class="space-y-3 mb-4 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-car mt-1 text-gray-400"></i> <span><strong>9h30:</strong> saída de Colonia.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-wine-glass mt-1 text-gray-400"></i> <span><strong>12h:</strong> almoço na Bodega Bouza, na zona rural de Montevidéu.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-road mt-1 text-gray-400"></i> <span><strong>14h:</strong> segunda parte da estrada, na hora da soneca, com uma parada se o bebê pedir.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-hotel mt-1 text-gray-400"></i> <span><strong>16h30–17h:</strong> check-in em Punta e noite livre.</span></li>
+                </ul>
+                <div class="winery-tip text-purple-800 p-3 rounded-lg text-xs mt-3">
+                    <strong>Bodega Bouza:</strong> <a href="https://www.cnnbrasil.com.br/viagemegastronomia/gastronomia/7-restaurantes-em-vinicolas-para-conhecer-no-uruguai/" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">reserva necessária</a>. Quem dirige não bebe; dá para levar uma garrafa.
+                </div>
+            </div>
+
+            <!-- Dia 6 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-2 h-full bg-orange-600"></div>
+                <img src="https://images.unsplash.com/photo-1583270423776-391f5d70576b?w=800&h=250&fit=crop" alt="Casapueblo, em Punta Ballena" class="attraction-image">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-orange-600 font-bold text-xs uppercase">Dia 6 • 21/05 (Sexta)</span>
+                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
+                </div>
+                <h2 class="text-xl font-bold mb-3">🌅 Punta Ballena</h2>
+                <p class="text-gray-600 text-sm mb-3">Bosque à tarde e pôr do sol na Casapueblo.</p>
+                <ul class="space-y-3 mb-4 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-hand-paper mt-1 text-gray-400"></i> <span><strong>10h:</strong> La Mano, na Playa Brava, e volta pelo porto, onde costumam aparecer lobos-marinhos.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> <span><strong>12h30:</strong> almoço e soneca.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-tree mt-1 text-gray-400"></i> <span><strong>14h45:</strong> Arboretum Lussich, um bosque com trilhas. A entrada é gratuita e, no inverno, abre <a href="https://www.infocasas.com.uy/blog/?p=1516" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">das 10h às 17h30</a>.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-sun mt-1 text-gray-400"></i> <span><strong>16h30:</strong> Casapueblo. O museu abre <a href="https://casapueblo.com.uy/" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">todos os dias, das 10h ao pôr do sol</a>, custa $U 600 por adulto e é grátis para menores de 12 anos. Para a Cerimônia do Sol, a casa sugere chegar 40 minutos antes.</span></li>
+                </ul>
+                <div class="baby-tip p-3 rounded-lg text-xs mt-3">
+                    <strong>Dica bebê:</strong> levem o canguru: a Casapueblo desce o penhasco em níveis.
+                </div>
+                <div class="bg-slate-50 p-3 rounded-lg text-xs mt-3">
+                    <strong>Se estiver nublado:</strong> troquem a Casapueblo para sábado.
+                </div>
+            </div>
+
+            <!-- Dia 7 -->
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-2 h-full bg-green-600"></div>
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-green-600 font-bold text-xs uppercase">Dia 7 • 22/05 (Sábado)</span>
+                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
+                </div>
+                <h2 class="text-xl font-bold mb-3">🎨 La Barra e Manantiales</h2>
+                <p class="text-gray-600 text-sm mb-3">Esculturas ao ar livre e último pôr do sol.</p>
+                <ul class="space-y-3 mb-4 text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-water mt-1 text-gray-400"></i> <span><strong>10h30:</strong> ponte ondulada e La Barra.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-palette mt-1 text-gray-400"></i> <span><strong>11h30:</strong> MACA, em Manantiales, com 40 hectares de gramado e esculturas. A entrada é gratuita e um guia indica abertura <a href="https://guia.melhoresdestinos.com.br/maca-em-punta-del-este.html" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">das 11h às 19h</a>.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> <span><strong>13h30:</strong> almoço em La Barra ou Manantiales e soneca no carro ou no hotel.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-sun mt-1 text-gray-400"></i> <span><strong>16h:</strong> calçadão da Playa Mansa e último pôr do sol.</span></li>
+                </ul>
+                <div class="bg-slate-50 p-3 rounded-lg text-xs mt-3">
+                    <strong>Opcional:</strong> trocar a tarde por José Ignacio, com farol e praia vazia, se o bebê estiver bem no carro.
                 </div>
             </div>
 
             <!-- Dia 8 -->
             <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-yellow-500"></div>
-                <img src="https://images.unsplash.com/photo-1730415117704-1b31cad3d0c3?w=800&h=250&fit=crop" alt="Ferry Puerto Madero" class="attraction-image">
+                <div class="absolute top-0 left-0 w-2 h-full bg-blue-600"></div>
                 <div class="flex justify-between items-start mb-2">
-                    <span class="text-yellow-600 font-bold text-xs uppercase">Dia 8 • 11/11 (Quarta)</span>
+                    <span class="text-blue-600 font-bold text-xs uppercase">Dia 8 • 23/05 (Domingo)</span>
                     <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
                 </div>
-                <h2 class="text-xl font-bold mb-3">🛳️ Travessia Uruguai → Argentina</h2>
-                <p class="text-gray-600 text-sm mb-3">Logística de Ferry: Embarque no fluviomarítimo (Buquebus/Colonia Express).</p>
+                <h2 class="text-xl font-bold mb-3">🏠 Volta a Recife</h2>
+                <p class="text-gray-600 text-sm mb-3">Cerca de 1h30 de estrada até o aeroporto.</p>
                 <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Café da manhã em Colônia del Sacramento + visita alguns pontos turísticos.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-passport mt-1 text-gray-400"></i> Aduana: Imigração argentina é feita em Colonia antes da travessia.</li>
+                    <li class="flex items-start gap-2"><i class="fas fa-coffee mt-1 text-gray-400"></i> <span><strong>8h:</strong> café da manhã, com as malas prontas desde a véspera.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-car mt-1 text-gray-400"></i> <span><strong>9h15:</strong> saída direto para o aeroporto de Carrasco, sem entrar em Montevidéu.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-key mt-1 text-gray-400"></i> <span><strong>11h:</strong> devolução do carro.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-passport mt-1 text-gray-400"></i> <span><strong>11h40:</strong> check-in, três horas antes do voo.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-plane-departure mt-1 text-gray-400"></i> <span><strong>14h40:</strong> decolagem, com chegada a Recife às 19h30.</span></li>
                 </ul>
-                <div class="winery-tip p-3 rounded-lg text-xs text-purple-800">
-                    <strong>Nota:</strong> Deixar o veículo em estacionamento seguro do porto se optar por explorar Colonia antes da travessia.
-                </div>
             </div>
         </div>
 
-        <!-- FASE 4: A METRÓPOLE PORTENHA (Dias 9-11) -->
-        <div id="buenosaires" class="fade-in space-y-6 hidden-tab">
-            <div class="hotel-card p-5 rounded-xl shadow-sm">
-                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Hospedagem em Buenos Aires</h3>
-                <p class="text-sm text-green-700 mt-1"><strong>Sugerido: Palacio Duhau - Park Hyatt ou CasaSur Recoleta.</strong> Bairros premium para exploração a pé.</p>
-            </div>
-            <!-- Dia 9 -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-red-600"></div>
-                <img src="https://images.unsplash.com/photo-1730415117704-1b31cad3d0c3?w=800&h=250&fit=crop" alt="Buenos Aires - Puerto Madero" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-red-600 font-bold text-xs uppercase">Dia 9 • 12/11 (Quinta)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🗓️ Explorando Buenos Aires (Puerto Madero & Recoleta)</h2>
-                <p class="text-gray-600 text-sm mb-3">Hotel em Recoleta ou Palermo.</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço: Cabaña Las Lilas – parrilla premium em Puerto Madero (carnes argentinas de alta qualidade).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-walking mt-1 text-gray-400"></i> Tarde: Passeio pelo cais, pontes e bares com vista do rio.</li>
-                </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Tarde & Noite:</strong> El Ateneo Grand Splendid (livraria impressionante), Cemitério da Recoleta, Jantar em El Preferido de Palermo.
-                </div>
-            </div>
-
-            <!-- Dia 10 -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-red-500"></div>
-                <img src="https://images.unsplash.com/photo-1643227790919-3fa31d2c5645?w=800&h=250&fit=crop" alt="Palermo - Ruas Coloridas" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-red-600 font-bold text-xs uppercase">Dia 10 • 13/11 (Sexta)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🍖 Palermo, Arte & Gastronomia Iconográfica</h2>
-                <p class="text-gray-600 text-sm mb-3">Manhã no MALBA (Museu de Arte Latino-Americana) — acervo moderno e relevante.</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço: Don Julio (Palermo) – considerado um dos melhores restaurantes de carne do mundo.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-shopping-bags mt-1 text-gray-400"></i> Tarde: Palermo Soho & Hollywood – boutiques, cafés, murais e cultura jovem.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-coffee mt-1 text-gray-400"></i> Parada para café em Ninina, Malvón ou Farinelli (cafés premium).</li>
-                </ul>
-                <div class="winery-tip p-3 rounded-lg text-xs text-purple-800">
-                    <strong>Jantar/Noite:</strong> Florería Atlántico – gastrobar sofisticado. Opção: show de tango ou espetáculo urbano.
-                </div>
-            </div>
-
-            <!-- Dia 11 -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-pink-600"></div>
-                <img src="https://images.unsplash.com/photo-1647286433325-1b421cd5e555?w=800&h=250&fit=crop" alt="La Boca - Caminito" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-pink-600 font-bold text-xs uppercase">Dia 11 • 14/11 (Sábado)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🏙️ San Telmo, La Boca e Encerramento Portenho</h2>
-                <p class="text-gray-600 text-sm mb-3">Manhã em San Telmo – bairro boêmio com antiquários e arte de rua. Aproveiite Feira de San Telmo se for domingo.</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Brunch: empanadas ou parrilla casual (El Hornero ou La Choripaneria).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-landmark mt-1 text-gray-400"></i> Tarde: La Boca & Caminito – ruas coloridas, atmosfera italiana, passeio fotográfico.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Almoço Tardio: Fervor (Recoleta) – frutos do mar ou grelhados argentinos.</li>
-
-                </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Opcional:</strong> Visita ao Museu da Bombonera ou tour do estádio do Boca Juniors (futebol argentino).
-                </div>
-            </div>
-        </div>
-
-        <!-- FASE 5: RETORNO A MONTEVIDÉU (Dias 12-13) -->
-        <div id="retorno" class="fade-in space-y-6 hidden-tab">
-            <div class="hotel-card p-5 rounded-xl shadow-sm">
-                <h3 class="font-bold text-green-800 flex items-center gap-2"><i class="fas fa-hotel"></i> Pernoite em Colonia</h3>
-                <p class="text-sm text-green-700 mt-1"><strong>Local:</strong> Charco Hotel ou Sheraton Colonia (segunda noite). Retorno tranquilo no dia seguinte.</p>
-            </div>
-
-            <!-- Dia 12 -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-indigo-600"></div>
-                <img src="https://images.unsplash.com/photo-1712926631295-abed884a8000?w=800&h=250&fit=crop" alt="Colonia del Sacramento" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-indigo-600 font-bold text-xs uppercase">Dia 12 • 14/11 (Sexta)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🛳️ Retorno a Colonia com Pernoite</h2>
-                <p class="text-gray-600 text-sm mb-3">Desembarque no Buquebus e retorno à Colonia del Sacramento para pernoite tranquila.</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-ship mt-1 text-gray-400"></i> Ferry desembarque em Colonia com veículo (~2 horas de travessia).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-hotel mt-1 text-gray-400"></i> Check-in no hotel (Charco Hotel ou Sheraton Colonia).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils mt-1 text-gray-400"></i> Jantar relaxado no Bairro Histórico — Charco Bistró ou El Drugstore.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-walking mt-1 text-gray-400"></i> Passeio noturno pela Calle de los Suspiros com iluminação tradicional.</li>
-                </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Hospedagem:</strong> Segunda noite em Colonia — repouso antes da etapa final.
-                </div>
-            </div>
-
-            <!-- Dia 13 -->
-            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 left-0 w-2 h-full bg-blue-700"></div>
-                <img src="https://images.unsplash.com/photo-1583166614653-1a1956372d9c?w=800&h=250&fit=crop" alt="Retorno - Aeroporto Carrasco" class="attraction-image">
-                <div class="flex justify-between items-start mb-2">
-                    <span class="text-blue-700 font-bold text-xs uppercase">Dia 13 • 15/11 (Sábado)</span>
-                    <label class="checkbox-wrapper"><input type="checkbox" class="hidden peer"><div class="w-6 h-6 rounded-full border-2 border-gray-300 peer-checked:bg-green-500 peer-checked:border-green-500 flex items-center justify-center text-white"><i class="fas fa-check text-[10px]"></i></div></label>
-                </div>
-                <h2 class="text-xl font-bold mb-3">🚗 Retorno a Montevidéu e Devolução do Veículo</h2>
-                <p class="text-gray-600 text-sm mb-3">Saída cedo de Colonia. Rumo a MVD: ~180 km até o Aeroporto de Carrasco.</p>
-                <ul class="space-y-3 mb-4 text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-coffee mt-1 text-gray-400"></i> Café da manhã em Colonia antes da partida.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-map-pin mt-1 text-gray-400"></i> Estrada de retorno pela Ruta 1 até Montevidéu.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-plug mt-1 text-gray-400"></i> Última recarga em ANCAP Rosario ou Leguizamón se necessário.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-check mt-1 text-gray-400"></i> Devolução do VE: Conferir itens, cabos e documentação no aeroporto às 14:00.</li>
-                </ul>
-                <div class="bg-slate-50 p-3 rounded-lg text-xs italic">
-                    <strong>Voo:</strong> Azul 8761 às 16:05 (MVD → REC 20:55). <strong>Observação:</strong> Multas de trânsito na Argentina podem ser debitadas posteriormente.
-                </div>
-            </div>
-        </div>
         <div id="conversor" class="fade-in space-y-6 hidden-tab">
             <div class="bg-white p-8 rounded-3xl shadow-xl border border-gray-100">
                 <div class="flex items-center gap-3 mb-6">
@@ -433,147 +343,71 @@
         <!-- LOGÍSTICA E VOOS -->
         <div id="logistica" class="fade-in space-y-6 hidden-tab">
             <div class="bg-blue-800 text-white rounded-2xl p-6 shadow-lg">
-                <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-ticket-alt text-yellow-300"></i> Reserva Azul: 123456</h3>
+                <h3 class="text-xl font-bold mb-4 flex items-center gap-2"><i class="fas fa-ticket-alt text-yellow-300"></i> Voos Azul</h3>
                 <div class="space-y-4">
                     <div class="border-l-2 border-white/20 pl-4">
-                        <p class="text-xs uppercase opacity-70 font-bold italic">Ida (04/11 • AD8760)</p>
-                        <p class="font-bold">REC 08:35 <i class="fas fa-arrow-right text-[10px]"></i> MVD 14:00</p>
+                        <p class="text-xs uppercase opacity-70 font-bold italic">Ida (16/05)</p>
+                        <p class="font-bold">REC <i class="fas fa-arrow-right text-[10px]"></i> MVD 14:25</p>
                     </div>
                     <div class="border-l-2 border-white/20 pl-4">
-                        <p class="text-xs uppercase opacity-70 font-bold italic">Volta (15/11 • AD8761)</p>
-                        <p class="font-bold">MVD 16:05 <i class="fas fa-arrow-right text-[10px]"></i> REC 20:55</p>
-                    </div>
-                </div>
-            </div>
-
-
-
-            <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
-                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2">Estimativa de Custos</h3>
-                <div class="space-y-4">
-                    <!-- Hospedagem -->
-                    <div class="bg-blue-50 p-4 rounded-xl border-l-4 border-blue-500">
-                        <p class="font-bold text-blue-900 mb-2 flex items-center gap-2"><i class="fas fa-hotel"></i> Hospedagem (~11 noites)</p>
-                        <table class="w-full text-sm text-blue-800">
-                            <thead>
-                                <tr class="border-b border-blue-200">
-                                    <th class="text-left py-2 font-bold">Local</th>
-                                    <th class="text-center py-2 font-bold">Diárias</th>
-                                    <th class="text-right py-2 font-bold">Previsão</th>
-                                    <th class="text-right py-2 font-bold">Confirmado (Duplo)</th>
-                                    <th class="text-right py-2 font-bold">Confirmado (Individual)</th>
-                                </tr>
-                            </thead>
-                            <tbody class="space-y-1">
-                                <tr class="border-b border-blue-100">
-                                    <td class="py-2">Punta del Este (hotel)</td>
-                                    <td class="text-center">3</td>
-                                    <td class="text-right">~R$ 2.000</td>
-                                    <td class="text-right">R$ 1.400 (US$ 266,40)</td>
-                                    <td class="text-right">R$ 1.400 (US$ 266,40)</td>
-                                </tr>
-                                <tr class="border-b border-blue-100">
-                                    <td class="py-2">Montevidéu (hotel)</td>
-                                    <td class="text-center">3</td>
-                                    <td class="text-right">~R$ 1.500</td>
-                                    <td class="text-right">~R$ 963 (*indisponível)</td>
-                                    <td class="text-right">~R$ 963 (*indisponível)</td>
-                                </tr>
-                                <tr class="border-b border-blue-100">
-                                    <td class="py-2">Colonia (hotel)</td>
-                                    <td class="text-center">1</td>
-                                    <td class="text-right">~R$ 600</td>
-                                    <td class="text-right">R$ 361,49</td>
-                                    <td class="text-right">R$ 361,49</td>
-                                </tr>
-                                <tr class="border-b border-blue-100">
-                                    <td class="py-2">Buenos Aires (hotel)</td>
-                                    <td class="text-center">3</td>
-                                    <td class="text-right">~R$ 1.500</td>
-                                    <td class="text-right">~R$ 1.400 (US$ 263,66)</td>
-                                    <td class="text-right">~R$ 1.200 (US$ 233,40)</td>
-                                </tr>
-                                <tr class="border-b border-blue-100">
-                                    <td class="py-2">Colonia (hotel)</td>
-                                    <td class="text-center">1</td>
-                                    <td class="text-right">~R$ 600</td>
-                                    <td class="text-right">R$ 361,49</td>
-                                    <td class="text-right">R$ 361,49</td>
-                                </tr>
-                                <tr class="bg-blue-100 font-bold">
-                                    <td class="py-2">Total (duplo)</td>
-                                    <td class="text-center">11</td>
-                                    <td class="text-right">~R$ 6.200</td>
-                                    <td class="text-right">R$ 4.485,98*</td>
-                                    <td class="text-right">R$ 4.285,98*</td>
-                                </tr>
-                                <tr class="bg-blue-50 font-bold">
-                                    <td colspan="4" class="py-2 text-right">Por pessoa: ~R$ 3.100 (previsão) | R$ 2.243 (confirmado)</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <!-- Aluguel de Carro -->
-                    <div class="bg-orange-50 p-4 rounded-xl border-l-4 border-orange-500">
-                        <p class="font-bold text-orange-900 mb-2 flex items-center gap-2"><i class="fas fa-car"></i> Aluguel Veículo Elétrico (11 dias)</p>
-                        <ul class="text-sm text-orange-800 space-y-1 ml-6">
-                            <li>• Diárias: US$ 299,20 ~ R$ 1.500</li>
-                            <li class="font-bold pt-2">Total estimado: ~R$ 1.500 - ~R$ 300,00 (5 pessoas)</li>
-                        </ul>
-                    </div>
-
-                    <!-- Ferry -->
-                    <div class="bg-green-50 p-4 rounded-xl border-l-4 border-green-500">
-                        <p class="font-bold text-green-900 mb-2 flex items-center gap-2"><i class="fas fa-ship"></i> Ferry Buquebus (Colonia ↔ Buenos Aires)</p>
-                        <ul class="text-sm text-green-800 space-y-1 ml-6">
-                            <li>• Passageiro (ida/volta): ~R$ 440 p/pessoa</li>
-                            <li>• Sem camarote (2h travessia)</li>
-                            <li class="font-bold pt-2">Total estimado: ~R$ 440</li>
-                        </ul>
-                    </div>
-
-                    <!-- Resumo Total -->
-                    <div class="bg-gradient-to-r from-slate-100 to-slate-50 p-4 rounded-xl border-2 border-slate-300 font-bold text-slate-900">
-                        <p class="flex justify-between items-center">
-                            <span>Subtotal (Hospedagem + Carro + Ferry):</span>
-                            <span class="text-lg text-blue-700">~R$ 3.940-4.500 p/pessoa (devido flutuações cambiais)</span>
-                        </p>
-                        <p class="text-xs text-slate-600 mt-2 italic">* Valores não incluem alimentação, ingressos museus, atividades extras e voos aéreos</p>
+                        <p class="text-xs uppercase opacity-70 font-bold italic">Volta (23/05)</p>
+                        <p class="font-bold">MVD 14:40 <i class="fas fa-arrow-right text-[10px]"></i> REC 19:30</p>
                     </div>
                 </div>
             </div>
 
             <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
-                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2"><i class="fas fa-info-circle text-blue-600"></i> Notas Importantes</h3>
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2"><i class="fas fa-clipboard-check text-blue-600"></i> O que reservar e confirmar</h3>
                 <ul class="space-y-3 text-sm text-gray-600">
-                    <li class="flex items-start gap-2"><i class="fas fa-id-card text-blue-500 mt-1"></i> Documentação: RG (original com foto recente) ou Passaporte obrigatórios.</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-car text-orange-500 mt-1"></i> Veículo Elétrico: Retirada em MVD (04/11) e devolução em Carrasco (15/11 ~14:00).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-ship text-green-500 mt-1"></i> Ferry Colonia: Buquebus (11/11) e retorno (14/11).</li>
-                    <li class="flex items-start gap-2"><i class="fas fa-utensils text-purple-500 mt-1"></i> IVA em Restaurantes: 22% desconto ao pagar com cartão internacional em Uruguai.</li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Emitir RG ou passaporte do bebê e conferir a data de emissão do RG dos adultos</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Incluir o bebê na reserva da Azul e confirmar o despacho de carrinho e cadeirinha</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Reservar os três hotéis com berço confirmado por escrito</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Reservar o carro de 16 a 23 de maio no aeroporto de Carrasco, com cadeirinha e tag de pedágio</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Confirmar com a locadora o balcão aberto no domingo, 16, à tarde e a devolução no domingo, 23, pela manhã</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Contratar seguro-viagem para os três</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Reservar o almoço na Bodega Bouza para quinta, 20</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Na semana da viagem, confirmar dias e horários de Casapueblo, Arboretum, MACA e museus de Colonia</span></label></li>
+                    <li><label class="flex items-start gap-2"><input type="checkbox" class="mt-1"> <span>Na véspera, conferir os horários dos dois voos</span></label></li>
                 </ul>
             </div>
 
-            <div class="bg-gradient-to-r from-amber-50 to-yellow-50 p-6 rounded-2xl border border-amber-200">
-                <h3 class="font-bold text-amber-900 mb-3 flex items-center gap-2"><i class="fas fa-star text-amber-500"></i> Dicas Gerais</h3>
-                <ul class="space-y-2 text-sm text-amber-800">
-                    <li>✓ Reserve hotéis e restaurantes com antecedência (especialmente Bodega Bouza e Bodega Garzón).</li>
-                    <li>✓ Mobilidade urbana: Uber/Cabify funcionam bem em MVD e Buenos Aires.</li>
-                    <li>✓ Câmbio: Leve dólares americanos para trocar a melhor taxa em casas de câmbio locais.</li>
-                    <li>✓ Clima (Novembro): Primavera austral — dias agradáveis, 18–25°C.</li>
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2"><i class="fas fa-car text-blue-600"></i> Carro e deslocamento</h3>
+                <ul class="space-y-3 text-sm text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-calendar-check mt-1 text-blue-500"></i> <span><strong>Período:</strong> o carro fica com vocês de domingo, 16, a domingo, 23, com retirada e devolução no aeroporto de Carrasco. Em Montevidéu, escolham hotel com garagem.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-baby mt-1 text-blue-500"></i> <span><strong>Cadeirinha:</strong> crianças de 0 a 12 anos vão <a href="https://www.impo.com.uy/bases/decretos-reglamento/81-2014" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">no banco de trás, com retenção infantil</a>. Informem à locadora a idade, o peso e a altura do bebê e peçam o modelo por escrito, ou levem a cadeirinha de casa.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-taxi mt-1 text-blue-500"></i> <span><strong>Aplicativo e táxi:</strong> não contem com cadeirinha no veículo. Com o bebê, usem o carro alugado.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-road mt-1 text-blue-500"></i> <span><strong>Pedágio:</strong> as praças entre Montevidéu e Colonia são <a href="https://www.viajenaviagem.com/destino/colonia-del-sacramento/como-chegar/" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">automáticas e exigem tag</a>. Confirmem que o carro já vem com ela.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-store-slash mt-1 text-blue-500"></i> <span><strong>Baixa temporada:</strong> em maio, parte dos restaurantes de Punta fecha ou abre só no fim de semana. Confirmem antes de sair.</span></li>
                 </ul>
             </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                <h3 class="font-bold text-slate-800 mb-4 flex items-center gap-2"><i class="fas fa-baby-carriage text-blue-600"></i> Bebê: documentos, clima e bagagem</h3>
+                <ul class="space-y-3 text-sm text-gray-600">
+                    <li class="flex items-start gap-2"><i class="fas fa-id-card mt-1 text-blue-500"></i> <span><strong>Documento:</strong> o bebê precisa de identidade ou passaporte próprio. A <a href="https://www.jb.com.br/editorias/2026/12/05/viagem-argentina-uruguai-paraguai-com-rg.html" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">certidão de nascimento não vale</a> como documento de viagem.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-file-signature mt-1 text-blue-500"></i> <span><strong>Autorização:</strong> se os dois pais viajam juntos, não é necessária. Se só um dos pais for, o outro assina uma autorização com firma reconhecida.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-address-card mt-1 text-blue-500"></i> <span><strong>RG dos adultos:</strong> companhias aéreas podem recusar documento emitido há mais de 10 anos. Levem o original físico.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-cloud-sun-rain mt-1 text-blue-500"></i> <span><strong>Clima:</strong> médias entre <a href="https://www.temperaturadomar.pt/america-do-sul/uruguai/month/maio/" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">14 °C e 18 °C</a>, com quatro ou cinco dias de chuva no mês. O vento na orla faz parecer mais frio.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-mitten mt-1 text-blue-500"></i> <span><strong>Roupa:</strong> camadas, gorro, casaco corta-vento, manta e capa de chuva para o carrinho.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-baby-carriage mt-1 text-blue-500"></i> <span><strong>Carrinho e canguru:</strong> o carrinho serve para as ramblas; o canguru, para Colonia e Casapueblo.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-plane mt-1 text-blue-500"></i> <span><strong>Azul:</strong> com 1 ano e 6 meses, o bebê ainda tem menos de 2 anos nos dois voos e pode ir no colo. As fontes divergem sobre despachar grátis carrinho e cadeirinha juntos ou <a href="https://www.melhoresdestinos.com.br/dicas-viagem-criancas-pets.html" target="_blank" rel="noopener" class="text-blue-600 hover:underline font-semibold">só um deles</a>. Confirmem na reserva.</span></li>
+                    <li class="flex items-start gap-2"><i class="fas fa-briefcase-medical mt-1 text-blue-500"></i> <span><strong>Saúde:</strong> seguro-viagem que inclua o bebê, remédios de uso habitual com receita e uma conversa com o pediatra antes de ir.</span></li>
+                </ul>
+            </div>
+
+            <p class="text-xs text-slate-500 italic">Preços e horários foram consultados em dezembro de 2026 e podem mudar até maio. Os tempos de passeio e os trajetos curtos sem link são estimativas.</p>
         </div>
 
     </main>
 
     <footer class="text-center text-gray-400 py-10 text-xs bg-white border-t border-gray-100">
-        <p>Uruguai & Argentina • Novembro 2026 • © Família em Viagem</p>
+        <p>Uruguai • Maio de 2027 • © Família em Viagem</p>
     </footer>
 
     <script>
         function switchTab(tabName) {
-            const tabs = ['punta1', 'mvd', 'colonia', 'buenosaires', 'retorno', 'logistica', 'conversor'];
+            const tabs = ['resumo', 'mvd', 'colonia', 'punta', 'conversor', 'logistica'];
             tabs.forEach(t => {
                 document.getElementById(t).classList.add('hidden-tab');
                 document.getElementById('btn-' + t).classList.remove('active-tab');
